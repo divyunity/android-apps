@@ -110,17 +110,32 @@
       word-break: break-all;
     }
     .meta strong { color: var(--text); }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .btn {
       display: block;
       text-align: center;
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.95rem;
-      padding: 13px 18px;
+      font-size: 0.9rem;
+      padding: 12px 14px;
       border-radius: 12px;
       color: #0b0f14;
       transition: opacity 0.15s ease;
     }
+    .btn-outline {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+    .btn-outline:hover { border-color: #3f5573; }
     .btn:hover { opacity: 0.92; }
     .moneta .btn { background: var(--moneta); }
     .roam .btn { background: var(--roam); }
@@ -177,9 +192,12 @@
             <strong>Package:</strong> com.moneta.finance<br />
             <strong>SHA-256:</strong> 54f158d18df76bcd64e58c50590c92844bff869034c4324657edecdbbfc93417
           </div>
-          <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/moneta-v1.0.0/moneta-v1.0.0.apk">
-            Download MONETA APK
-          </a>
+          <div class="btn-row">
+            <a class="btn-outline" href="./moneta/">App Page</a>
+            <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/moneta-v1.0.0/moneta-v1.0.0.apk">
+              Download APK
+            </a>
+          </div>
         </div>
       </article>
 
@@ -205,9 +223,12 @@
             <strong>Package:</strong> com.roam.explore<br />
             <strong>SHA-256:</strong> 71c7262bbbab02ae71b651683048e96ae850326a0fa64c17d6978caee62592b9
           </div>
-          <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/roam-v1.0.0/roam-v1.0.0.apk">
-            Download ROAM APK
-          </a>
+          <div class="btn-row">
+            <a class="btn-outline" href="./roam/">App Page</a>
+            <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/roam-v1.0.0/roam-v1.0.0.apk">
+              Download APK
+            </a>
+          </div>
         </div>
       </article>
 
@@ -233,9 +254,12 @@
             <strong>Package:</strong> com.scanly.documents<br />
             <strong>SHA-256:</strong> 2fdb2fcf63be017c4b401fb8c9e4ee635e085fbdf11e8def0548b8d3014f3948
           </div>
-          <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/scanly-v1.0.0/scanly-v1.0.0.apk">
-            Download SCANLY APK
-          </a>
+          <div class="btn-row">
+            <a class="btn-outline" href="./scanly/">App Page</a>
+            <a class="btn" href="https://github.com/divyunity/android-apps/releases/download/scanly-v1.0.0/scanly-v1.0.0.apk">
+              Download APK
+            </a>
+          </div>
         </div>
       </article>
     </main>
